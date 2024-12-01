@@ -6,7 +6,7 @@ DNS resolution is the process of converting a human-readable domain name (e.g ex
 # Firewall
 A firewall is a security system designed to monitor and control incoming and outgoing network traffic based on predetermined security rules. It acts as a barrier between a trusted internal network (e.g., our home or corporate network) and untrusted networks (e.g., the internet), helping protect devices and data from unauthorized access, cyberattacks, and malicious software.
 # Port Blocking
-Port Blocking is a network security measure where specific communication ports are intentionally closed to prevent unauthorized or unwanted data transmission through ports. [Port](https://github.com/talhakhan03/cybersecurity-of-iot/wiki/Home/_edit#_Port)s serves as a communication endpoint for networked devices and blocking them restricts access to certain services or applications.
+Port Blocking is a network security measure where specific communication ports are intentionally closed to prevent unauthorized or unwanted data transmission through ports. [Port](https://github.com/talhakhan03/cybersecurity-of-iot/wiki/Port)s serves as a communication endpoint for networked devices and blocking them restricts access to certain services or applications.
 # Port
 * A port is a virtual point where network connections start or end.
 * Ports are identified by numbers (ranging from 0 to 65535) and are associated with specific services or protocols.
