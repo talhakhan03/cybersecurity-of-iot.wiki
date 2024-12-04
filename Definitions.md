@@ -1,2 +1,2 @@
-#Packet Forwarder
+# Packet Forwarder
 A packet forwarder is a software or firmware used in LoRaWAN networks to facilitate communication between LoRa end devices and a network server. It operates as a part of the LoRaWAN gateway, responsible for forwarding received data packets to a network server and transmitting downlink packets from the server to the devices.
